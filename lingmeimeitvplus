@@ -6,7 +6,7 @@
   "sites": [
     {
       "key": "豆瓣",
-      "name": "TG：@pojieshare 免费资源频道",
+      "name": "TG：@pojieshare免费资源频道",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
