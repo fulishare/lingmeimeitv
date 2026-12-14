@@ -1,7 +1,7 @@
 {
     "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261214/exfc/0X0/easy12.14.png;md5;2b78425a78d597af81591e775b2a26a5",
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
-    "logo": "https://pic2.ziyuan.wang/user/Easy/2026/11/easy1_856a9fd04a026.png",
+    "logo": "https://github.com/fulishare/lingmeimeitv/blob/main/app_icon.png",
     "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
     "sites": [
         {
