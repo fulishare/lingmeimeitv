@@ -5,7 +5,7 @@
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "sites": [
     {
-      "key": "豆瓣",
+      "key": "苓妹妹",
       "name": "TG：@pojieshare免费资源频道",
       "type": 3,
       "api": "csp_Douban",
